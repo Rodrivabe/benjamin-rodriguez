@@ -96,6 +96,27 @@ nav a { color: var(--muted); }
   border-top: 1px solid var(--line);
 }
 .project:last-child { border-bottom: 1px solid var(--line); }
+.project-logo {
+  display: grid;
+  place-items: center;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border-radius: 4px;
+  background: #f7f9fc;
+}
+.project-logo img {
+  grid-area: 1 / 1;
+  display: block;
+  width: 78%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.project-logo--honey img { width: 100%; transform: scale(1.15); }
 .project h3 { font-size: clamp(1.4rem, 3vw, 2.05rem); margin: 0; letter-spacing: -0.035em; }
 .role, .breakdown { color: var(--muted); line-height: 1.65; }
 .role { margin: 5px 0 0; }
